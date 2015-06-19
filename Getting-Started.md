@@ -7,33 +7,33 @@
 ### Using the Priority Queue ###
 
 In order to use `HeapPriorityQueue`, the class you want to enqueue must extend the `PriorityQueueNode` class *[(Why?)](Why-do-I-have-to-extend-PriorityQueueNode-to-enqueue-something%3F)*.
-
-    //Example of how to create a priority queue node class
-    public class MyNode : PriorityQueueNode
-    {
-         //Put custom properties here
-    }
-
+```C#
+//Example of how to create a priority queue node class
+public class MyNode : PriorityQueueNode
+{
+     //Put custom properties here
+}
+```
 To actually create the priority queue, you need to pass the max queue-size to its constructor.
-
-    HeapPriorityQueue queue = new HeapPriorityQueue(MAX_SIZE);
-
+```C#
+HeapPriorityQueue queue = new HeapPriorityQueue(MAX_SIZE);
+```
 This is the maximum number of nodes you will ever enqueue.  **For speed purposes, the queue does not attempt to resize itself**; enqueuing more than the max number of nodes will cause an exception to be thrown.
 
 *Note that it is recommended - though not required - that you access the queue through its concrete type, `HeapPriorityQueue`, rather than its interface `IPriorityQueue`, because the JIT can theoretically optimize method calls on concrete types better.*
 
 After that, calls to `Enqueue()`, `Dequeue()`, `Contains()` etc. are straight-forward.
-
-    MyNode myNode = new MyNode();
-    double priority = 10;
-    queue.Enqueue(myNode, priority);
-    //Later ...
-    MyNode nextNode = queue.Dequeue();
-
+```C#
+MyNode myNode = new MyNode();
+double priority = 10;
+queue.Enqueue(myNode, priority);
+//Later ...
+MyNode nextNode = queue.Dequeue();
+```
 If you need to update the priority of a node, call `queue.UpdatePriority(node, priority)`.  Remember, do not alter any of the properties from the `PriorityQueueNode` base-class yourself!
-
-    queue.UpdatePriority(nodeAlreadyInQueue, 100);
-
+```C#
+queue.UpdatePriority(nodeAlreadyInQueue, 100);
+```
 ## Warning! ##
 
 Be careful not to call `UpdatePriority()` on nodes that aren't in the priority queue, or to call `Enqueue()` on nodes that are.  Also make sure not to add the same node to two different priority queues at once.
@@ -44,9 +44,7 @@ Also note that **the priority queue is not thread safe.**
 
 Here is a fully working minimal example
 
-```
-#!c#
-
+```C#
 using System;
 using Priority_Queue;
 
