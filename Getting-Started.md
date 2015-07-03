@@ -40,6 +40,8 @@ Be careful not to call `UpdatePriority()` on nodes that aren't in the priority q
 
 Also note that **the priority queue is not thread safe.**
 
+The priority queue runs much slower in DEBUG builds, due to safety checks to save you from shooting yourself in the foot.  For maximum speed, these safety checks do not exist in the RELEASE build.
+
 ---
 
 Here is a fully working minimal example
