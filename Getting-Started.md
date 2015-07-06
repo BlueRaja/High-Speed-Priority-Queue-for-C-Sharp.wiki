@@ -18,7 +18,7 @@ To actually create the priority queue, you need to pass the max queue-size to it
 ```C#
 HeapPriorityQueue queue = new HeapPriorityQueue(MAX_SIZE);
 ```
-This is the maximum number of nodes you will ever enqueue.  **For speed purposes, the queue does not attempt to resize itself**; enqueuing more than the max number of nodes will cause an exception to be thrown.
+This is the maximum number of nodes you will ever enqueue.  **For speed purposes, the queue does not attempt to resize itself**; enqueuing more than the max number of nodes will cause undefined behavior.
 
 *Note that it is recommended - though not required - that you access the queue through its concrete type, `HeapPriorityQueue`, rather than its interface `IPriorityQueue`, because the JIT can theoretically optimize method calls on concrete types better.*
 
