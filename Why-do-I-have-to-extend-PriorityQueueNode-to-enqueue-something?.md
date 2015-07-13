@@ -10,7 +10,7 @@ private class Node<T>
     //etc.
 }
 ```
-This paradigm is convenient - it instantly supports storing instances of classes - but slow.  Every time you call `.Add()`, you have to do another `Node` allocation.  On Windows, allocations are fast *(though on XBox 360 and Windows Phone they are still pretty slow)*, but not doing any allocation is even faster.  You could, however, solve this issue with a pool of objects.
+This paradigm is convenient - it instantly supports storing instances of _all_ classes - but slow.  Every time you call `.Add()`, you have to do another `Node` allocation.  On Windows, allocations are fast *(though on XBox 360 and Windows Phone they are still pretty slow)*, but not doing any allocation is even faster.  You could, however, solve this issue with a pool of objects.
 
 Another issue is that, to implement `.Contains()`, we either have to search for the value in the data structure (slow) or store a separate `Dictionary<T, Node>` to map values to nodes.  The latter is actually pretty fast, but we can do much better.
 
