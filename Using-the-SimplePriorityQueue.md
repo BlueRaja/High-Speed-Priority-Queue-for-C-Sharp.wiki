@@ -1,4 +1,4 @@
-`SimplePriorityQueue` is built to work exactly as you'd expect, without all the gotchas that `FastPriorityQueue` has.
+`SimplePriorityQueue` is built to work exactly as you'd expect, without all the gotchas that `FastPriorityQueue` has.  It's thread-safe, auto-resizes itself, performs safety checks, etc.
 
 Here is the `IPriorityQueue` interface, with all the documentation comments removed:
 
