@@ -1,4 +1,4 @@
-In order to use `FastPriorityQueue`, the class you want to enqueue must extend the `FastPriorityQueueNode` class *[(Why?)](Why-do-I-have-to-extend-FastPriorityQueueNode-to-enqueue-something%3F)*.
+In order to use `FastPriorityQueue`, the class you want to enqueue must extend the `FastPriorityQueueNode` class *[(Why?)](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Why-do-I-have-to-extend-FastPriorityQueueNode-to-enqueue-something-to-FastPriorityQueue%3F)*.
 ```C#
 //Example of how to create a priority queue node class
 public class MyNode : FastPriorityQueueNode
