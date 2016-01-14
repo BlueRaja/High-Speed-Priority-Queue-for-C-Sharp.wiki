@@ -14,7 +14,7 @@ This paradigm is convenient - it instantly supports storing instances of _all_ c
 
 Another issue is that, to implement `.Contains()`, we either have to search for the value in the data structure (slow) or store a separate `Dictionary<T, Node>` to map values to nodes.  The latter is actually pretty fast, but we can do much better.
 
-By forcing the values to extend `PriorityQueueNode`, we can avoid both of those issues.  For example, here is the code for `.Contains()` in `HeapPriorityQueue`:
+By forcing the values to extend `PriorityQueueNode`, we can avoid both of those issues.  For example, here is the code for `.Contains()` in `FastPriorityQueue`:
 ```C#
 public bool Contains(T node)
 {
