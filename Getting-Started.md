@@ -1,8 +1,15 @@
 ### Adding the Priority Queue to your project ###
 
-1.  [Add](http://msdn.microsoft.com/en-us/library/ms173814.aspx) `Priority Queue/Priority Queue.csproj` to your solution.
-2.  [Reference](http://msdn.microsoft.com/en-us/library/wkze6zky%28v=vs.80%29.aspx) the `Priority Queue` project from any projects you want to use it from.
-3.  Add `using Priority_Queue` to the top of any files you want to use it from.
+## Method 1: NuGet _(recommended)_ ##
+
+1. Right-click your project in Visual Studio and choose "Manage NuGet Packages".
+2. Search for `OptimizedPriorityQueue`, then click 'Install'.
+
+## Method 1: Clone the repo ##
+
+1. Clone the repo using git.
+2.  [Add](http://msdn.microsoft.com/en-us/library/ms173814.aspx) `Priority Queue/Priority Queue.csproj` to your solution.
+3.  [Reference](http://msdn.microsoft.com/en-us/library/wkze6zky%28v=vs.80%29.aspx) the `Priority Queue` project from any projects you want to use it from.
 
 ### Which implementation should I use? ###
 
