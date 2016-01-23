@@ -3,7 +3,7 @@
 ##### Method 1: NuGet _(recommended)_ #####
 
 1. Right-click your project in Visual Studio and choose "Manage NuGet Packages".
-2. Search for `OptimizedPriorityQueue`, then click 'Install'.
+2. Under 'Browse', search for `OptimizedPriorityQueue`, then click 'Install'.
 
 ##### Method 2: Clone the repo #####
 
