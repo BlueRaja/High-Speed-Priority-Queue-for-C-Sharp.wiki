@@ -4,7 +4,7 @@
 
 1. Right-click your project in Visual Studio and choose "Manage NuGet Packages".
 2. Under 'Browse', search for `OptimizedPriorityQueue`, then click 'Install'.
-3. Remember to add `using Priority_Queue;` to the top of any classes you want to use the Priority Queue from.
+3. Remember to add `using Priority_Queue;` to the top of any classes you want to use it from.
 
 ##### Method 2: Clone the repo #####
 
