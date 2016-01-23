@@ -1,11 +1,11 @@
 ### Adding the Priority Queue to your project ###
 
-## Method 1: NuGet _(recommended)_ ##
+# Method 1: NuGet _(recommended)_ #
 
 1. Right-click your project in Visual Studio and choose "Manage NuGet Packages".
 2. Search for `OptimizedPriorityQueue`, then click 'Install'.
 
-## Method 1: Clone the repo ##
+# Method 1: Clone the repo #
 
 1. Clone the repo using git.
 2.  [Add](http://msdn.microsoft.com/en-us/library/ms173814.aspx) `Priority Queue/Priority Queue.csproj` to your solution.
