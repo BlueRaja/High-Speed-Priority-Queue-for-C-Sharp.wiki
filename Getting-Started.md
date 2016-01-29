@@ -11,7 +11,7 @@
 1. Clone the repo using git.
 2.  [Add](http://msdn.microsoft.com/en-us/library/ms173814.aspx) `Priority Queue/Priority Queue.csproj` to your solution.
 3.  [Reference](http://msdn.microsoft.com/en-us/library/wkze6zky%28v=vs.80%29.aspx) the `Priority Queue` project from any projects you want to use it from.
-4. Remember to add `using Priority_Queue;` to the top of any classes you want to use the Priority Queue from.
+4. Remember to add `using Priority_Queue;` to the top of any classes you want to use it from.
 
 ### Which implementation should I use? ###
 
