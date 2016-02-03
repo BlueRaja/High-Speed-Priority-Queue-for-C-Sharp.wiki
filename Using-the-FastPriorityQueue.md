@@ -1,4 +1,4 @@
-`FastPriorityQueue` is designed to be _as fast_ as possible, especially for pathfinding, at the cost of convenience and safety.  If you're just looking for a plain ol' priority queue, use the [`SimplePriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-SimplePriorityQueue) instead.
+`FastPriorityQueue` is designed to be _as fast_ as possible, especially for pathfinding, at the cost of convenience and safety.  If you're just looking for a plain ol' priority queue, use [`SimplePriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-SimplePriorityQueue) instead.
 
 In order to use `FastPriorityQueue`, the class you want to enqueue must extend the `FastPriorityQueueNode` class *[(Why?)](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Why-do-I-have-to-extend-FastPriorityQueueNode-to-enqueue-something-to-FastPriorityQueue%3F)*.
 ```C#
