@@ -10,7 +10,7 @@ public class MyNode : FastPriorityQueueNode
 ```
 To actually create the priority queue, you need to pass the max queue-size to its constructor.
 ```C#
-FastPriorityQueue queue = new FastPriorityQueue(MAX_SIZE);
+FastPriorityQueue<MyNode> queue = new FastPriorityQueue<MyNode>(MAX_SIZE);
 ```
 This is the maximum number of nodes you will ever enqueue.  **For speed purposes, the queue does not attempt to resize itself**; enqueuing more than the max number of nodes will cause undefined behavior.
 
