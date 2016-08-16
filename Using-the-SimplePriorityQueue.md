@@ -1,4 +1,4 @@
-`SimplePriorityQueue` is built to work exactly as you'd expect, without all the gotchas that [`FastPriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-FastPriorityQueue) has.  It's thread-safe, auto-resizes itself, performs safety checks, etc.
+`SimplePriorityQueue` is built to work exactly as you'd expect, without all the gotchas that [`FastPriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-FastPriorityQueue) has.  It's stable, thread-safe, auto-resizes itself, performs safety checks, etc.
 
 Here is the `IPriorityQueue` interface, with all the documentation comments removed:
 
