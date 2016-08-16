@@ -1,4 +1,7 @@
-`FastPriorityQueue` is designed to be _as fast_ as possible, especially for pathfinding, at the cost of convenience and safety.  If you're just looking for a plain ol' priority queue, use [`SimplePriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-SimplePriorityQueue) instead.  For a version of `FastPriorityQueue` that has [stable dequeues](http://programmers.stackexchange.com/questions/247440/what-does-it-mean-for-a-sorting-algorithm-to-be-stable), use `StablePriorityQueue`.
+`FastPriorityQueue` is designed to be _as fast_ as possible, especially for pathfinding, at the cost of convenience and safety.
+
+* If you're just looking for a plain ol' priority queue, use [`SimplePriorityQueue`](https://github.com/BlueRaja/High-Speed-Priority-Queue-for-C-Sharp/wiki/Using-the-SimplePriorityQueue)
+* For a version of `FastPriorityQueue` that has [stable dequeuing](http://programmers.stackexchange.com/questions/247440/what-does-it-mean-for-a-sorting-algorithm-to-be-stable), use `StablePriorityQueue`.
 
 ---
 
