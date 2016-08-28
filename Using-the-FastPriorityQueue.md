@@ -24,7 +24,7 @@ This is the maximum number of nodes you will ever enqueue.  **For speed purposes
 After that, calls to `Enqueue()`, `Dequeue()`, `Contains()` etc. are straight-forward.
 ```C#
 MyNode myNode = new MyNode();
-double priority = 10;
+float priority = 10;
 queue.Enqueue(myNode, priority);
 //Later ...
 MyNode nextNode = queue.Dequeue();
