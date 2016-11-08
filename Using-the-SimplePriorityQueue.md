@@ -3,22 +3,20 @@
 Here is the `IPriorityQueue` interface, with all the documentation comments removed:
 
 ```C#
-public interface IPriorityQueue<T> : IEnumerable<T>
+public interface IPriorityQueue<TItem, TPriority> : IEnumerable<TItem>
 {
-	void Enqueue(T node, float priority);
-	T Dequeue();
+	void Enqueue(TItem node, TPriority priority);
+	TItem Dequeue();
 	void Clear();
-	bool Contains(T node);
-	void Remove(T node);
-	void UpdatePriority(T node, float priority);
-	T First { get; }
+	bool Contains(TItem node);
+	void Remove(TItem node);
+	void UpdatePriority(TItem node, TPriority priority);
+	TItem First { get; }
 	int Count { get; }
 }
 ```
 
 Each method works exactly as you'd expect.  For more information about each method, see the method documentation.
-
-If you need to use non-`float` priorities, there is also `SimplePriorityQueue<TItem, TPriority>`
 
 ## Example ##
 
@@ -35,6 +33,7 @@ namespace Priority_Queue_Example
         public static void RunExample()
         {
             //First, we create the priority queue.
+            //By default, priority-values are of type 'float'
             SimplePriorityQueue<string> priorityQueue = new SimplePriorityQueue<string>();
 
             //Now, let's add them all to the queue (in some arbitrary order)!
