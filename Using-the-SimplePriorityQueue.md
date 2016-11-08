@@ -18,6 +18,8 @@ public interface IPriorityQueue<T> : IEnumerable<T>
 
 Each method works exactly as you'd expect.  For more information about each method, see the method documentation.
 
+If you need to use non-`float` priorities, there is also `SimplePriorityQueue<TItem, TPriority>`
+
 ## Example ##
 
 Here is a fully working minimal example
