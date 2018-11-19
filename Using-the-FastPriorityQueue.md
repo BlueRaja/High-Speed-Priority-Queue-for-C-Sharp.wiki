@@ -35,11 +35,13 @@ queue.UpdatePriority(nodeAlreadyInQueue, 100);
 ```
 ## Warning! ##
 
-Be careful not to call `UpdatePriority()` on nodes that aren't in the priority queue, or to call `Enqueue()` on nodes that are.  Also make sure not to add the same node to two different priority queues at once.
+Be careful not to call `UpdatePriority()` on nodes that aren't in the priority queue, or to call `Enqueue()` on nodes that are.
 
 Also note that **the priority queue is not thread safe.**
 
-The priority queue runs much slower in DEBUG builds, due to safety checks to save you from shooting yourself in the foot.  For maximum speed, these safety checks do not exist in the RELEASE build.
+Make sure not to add the same node to two different priority queues at once.  If you want to enqueue a node that once belonged to one queue into a different queue, you **must** call `oldQueue.ResetNode(node)` first, after it's been removed.
+
+The priority queue runs much slower in DEBUG builds, due to safety checks to save you from shooting yourself in the foot.  For maximum speed, these safety checks do not exist in the RELEASE build.  If you are encountering a bug related to the priority queue, try running the debug build _(not available over NuGet)_.
 
 ---
 
