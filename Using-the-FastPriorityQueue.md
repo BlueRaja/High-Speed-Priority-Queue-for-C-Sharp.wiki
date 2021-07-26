@@ -86,7 +86,8 @@ namespace Priority_Queue_Example
             priorityQueue.Enqueue(user42, 4);
             priorityQueue.Enqueue(user3, 3);
 
-            //Change user2's priority to 2.  Since user2 is already in the priority queue, we call UpdatePriority() to do this
+            //Change user2's priority to 2.  
+            //Since user2 is already in the priority queue, we call UpdatePriority() to do this
             priorityQueue.UpdatePriority(user2, 2);
 
             //Finally, we'll dequeue all the users and print out their names
@@ -103,7 +104,8 @@ namespace Priority_Queue_Example
             //4 - Joseph
             //4 - Ryan
 
-            //Notice that when two users with the same priority were enqueued, they were dequeued in the same order that they were enqueued.
+            //Notice that when two users with the same priority were enqueued
+            //they were dequeued in the same order that they were enqueued.
         }
     }
 }
